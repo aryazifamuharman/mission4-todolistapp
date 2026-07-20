@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-image: url("./image/bg-todolist.jpg");
+  box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.7);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.header {
+  background-color: yellow;
+  text-align: center;
+  justify-content: center;
+  padding: 5px;
+  border-radius: 12px;
+}
+
+main {
+  width: 90%;
+  height: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+.who {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.who input {
+  width: 200px;
+  height: 20px;
+  padding: 10px;
+  border: 1px solid yellow;
+  border-radius: 8px;
+}
+
+.task {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group1 {
+  padding: 5px;
+}
+
+.form-input {
+  width: 100%;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid yellow;
+  border-radius: 4px;
+}
+
+.form-group2 {
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.form-group2 input {
+  width: 90px;
+}
+
+.form-group2 button {
+  padding: 4px;
+  background-color: yellow;
+  border-radius: 4px;
+}
+
+.lists-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+.todo-section,
+.done-section {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.todo-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+#clear-all {
+  background: red;
+  border: none;
+  border-radius: 6px;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.15);
+  list-style: none;
+}
+
+.priority-high {
+  border-left: 4px solid red;
+}
+.priority-medium {
+  border-left: 4px solid orange;
+}
+.priority-low {
+  border-left: 4px solid green;
+}
+
+.due-date {
+  margin-left: auto;
+  font-size: 11px;
+  color: #ddd;
+}
+
+.delete-btn {
+  background: transparent;
+  border: none;
+  color: #ff6b6b;
+  cursor: pointer;
+  font-size: 14px;
+}

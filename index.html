@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To Do List App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1>To Do List App</h1>
+      <p>Welcome to your personal to-do list!</p>
+    </header>
+
+    <main>
+      <form class="who">
+        <label for="name">Name:</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          placeholder="Enter your name"
+          required
+        />
+
+        <label for="position">Position:</label>
+        <input
+          type="text"
+          id="position"
+          name="position"
+          placeholder="Enter your position"
+          required
+        />
+      </form>
+
+      <form class="task" id="task-form">
+        <div class="form-group1">
+          <label class="form-label" for="new-task">Add New Task:</label>
+          <input
+            class="form-input"
+            type="text"
+            id="new-task"
+            name="new-task"
+            placeholder="Enter a new task"
+            required
+          />
+        </div>
+
+        <div class="form-group2">
+          <label for="priority" hidden>Priority:</label>
+          <select id="priority" name="priority">
+            <option value="high">High</option>
+            <option value="medium">Medium</option>
+            <option value="low">Low</option>
+          </select>
+
+          <label for="due-date">Due Date:</label>
+          <input type="date" id="due-date" name="due-date" />
+
+          <button type="submit">Add Task</button>
+        </div>
+      </form>
+
+      <div class="lists-wrapper">
+        <div class="todo-section">
+          <div class="todo-header">
+            <h2>To Do</h2>
+            <button id="clear-all" type="button">Clear All</button>
+          </div>
+          <ul id="todo-list"></ul>
+        </div>
+
+        <div class="done-section">
+          <h2>Done</h2>
+          <ul id="done-list"></ul>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
